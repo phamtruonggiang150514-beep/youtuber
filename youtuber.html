@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Profiles</title>
+    <!-- Nhúng font chữ phong cách Gaming từ Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        /* === Quy tắc chung (Reset & Base) === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0d0e15; /* Nền tối đậm chất gaming */
+            color: #e2e8f0;
+            font-family: 'Roboto', sans-serif;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* === Giao diện từng thẻ Profile === */
+        .profile-card {
+            background: linear-gradient(145deg, #151823, #1b1f32);
+            border: 2px solid #2a2f45;
+            border-radius: 16px;
+            width: 100%;
+            max-width: 500px;
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Hiệu ứng phát sáng đặc trưng cho từng nhân vật khi hover */
+        .lowgaming-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff0055;
+            box-shadow: 0 0 20px rgba(255, 0, 85, 0.3);
+        }
+
+        .obviou-card:hover {
+            transform: translateY(-5px);
+            border-color: #00f0ff;
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.3);
+        }
+
+        /* === Tiêu đề Gaming === */
+        .profile-card h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #2a2f45;
+        }
+
+        .lowgaming-card h1 {
+            color: #ff0055;
+            text-shadow: 0 0 10px rgba(255, 0, 85, 0.5);
+        }
+
+        .obviou-card h1 {
+            color: #00f0ff;
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+
+        /* === Nội dung giới thiệu === */
+        .intro-title {
+            font-weight: 500;
+            color: #94a3b8;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+
+        .info-list {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .info-list li {
+            background: rgba(255, 255, 255, 0.03);
+            margin-bottom: 8px;
+            padding: 10px 15px;
+            border-left: 4px solid #475569;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        /* Tùy biến màu viền danh sách cho từng bên */
+        .lowgaming-card .info-list li { border-left-color: #ff0055; }
+        .obviou-card .info-list li { border-left-color: #00f0ff; }
+
+        .info-list li strong {
+            color: #ffffff;
+            margin-right: 5px;
+        }
+
+        /* === Nút bấm YouTube phong cách Cyber === */
+        .btn-youtube {
+            display: inline-block;
+            width: 100%;
+            text-align: center;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 14px 20px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .lowgaming-card .btn-youtube {
+            background: #ff0055;
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(255, 0, 85, 0.4);
+        }
+
+        .lowgaming-card .btn-youtube:hover {
+            background: #cc0044;
+            box-shadow: 0 0 25px rgba(255, 0, 85, 0.7);
+        }
+
+        .obviou-card .btn-youtube {
+            background: #00f0ff;
+            color: #0d0e15;
+            box-shadow: 0 4px 15px rgba(0, 240, 255, 0.4);
+        }
+
+        .obviou-card .btn-youtube:hover {
+            background: #00ccd9;
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.7);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- THẺ PROFILE LOWGAMING -->
+    <div class="profile-card lowgaming-card">
+        <h1>LOWGAMING</h1>
+        
+        <p class="intro-title">🎮 Giới thiệu bản thân:</p>
+        <ul class="info-list">
+            <li><strong>Tuổi:</strong> 15</li>
+            <li><strong>Đặc điểm nổi bật:</strong> Chơi FF hay, học chuyên Toán</li>
+            <li><strong>Sở thích:</strong> Chơi game và quay video</li>
+            <li><strong>Ngôi trường theo học:</strong> Thằng làm web không biết nên không điền</li>
+        </ul>
+
+        <a href="https://www.youtube.com/@Lowgamingdz" target="_blank" class="btn-youtube">
+            Trang YouTube Xem Và Khen
+        </a>
+    </div>
+
+    <!-- THẺ PROFILE OBVIOUGAMING -->
+    <div class="profile-card obviou-card">
+        <h1>Obviougaming</h1>
+        
+        <p class="intro-title">🎮 Giới thiệu bản thân:</p>
+        <ul class="info-list">
+            <li><strong>Tuổi:</strong> 13</li>
+            <li><strong>Đặc điểm nổi bật:</strong> Đẹp trai hơn Lowgamingdz, chơi FF hay hơn Lowgamingdz, cái gì cũng hơn thằng Lowgamingdz</li>
+            <li><strong>Ngôi trường theo học:</strong> Thằng làm web không biết nên không điền</li>
+        </ul>
+
+        <a href="http://www.youtube.com/@Kibplegaming1420" target="_blank" class="btn-youtube">
+            Trang YouTube Xem Và Khen
+        </a>
+    </div>
+
+</body>
+</html>
